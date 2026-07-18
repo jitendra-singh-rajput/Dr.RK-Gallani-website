@@ -1,0 +1,6 @@
+{
+  "name": "Gallani Clinic",
+  "description": "Premium medical clinic website for Dr. Raj Kumar Gallani, a trusted General and Family Physician in Indore with 31+ years of experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
